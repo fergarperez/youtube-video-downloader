@@ -1,0 +1,10 @@
+# Entorno Virtual
+venv/
+.venv/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema operativo y editor (opcional)
+.DS_Store
